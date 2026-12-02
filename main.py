@@ -1,7 +1,6 @@
 #libraries import
 import os
 from dotenv import load_dotenv
-import psycopg2
 from telegram import Update, ReplyKeyboardMarkup, ReplyKeyboardRemove
 from telegram.ext import (
     Application, CommandHandler, MessageHandler,
