@@ -70,7 +70,7 @@ CREATE TABLE users
 CREATE TABLE gifts
 (
     id SERIAL PRIMARY KEY,
-    user_id BIGINT NOT NULL REFERENCES users(id) ON DELETE CASCADE,
+    user_id BIGINT NOT NULL REFERENCES users(user_id) ON DELETE CASCADE,
     label TEXT NOT NULL,
     image_file_id VARCHAR(255),
     created_at TIMESTAMP NOT NULL DEFAULT NOW()
