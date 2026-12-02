@@ -20,13 +20,13 @@
 <img src="for_readme/video2.gif" width="600">
 
 <h3>Принцип работы</h3>
-<p>Для понимания работы бота я составил подобие диаграммы деятельности</p>
+<p>Для понимания работы бота я составил подобие диаграммы деятельности.</p>
 
 <img src="for_readme/diagram_ru.png" width="800">
 
 <p>Диаграмма выше показывает основные сценарии работы бота. Она создана для иллюстрации того, как бот обрабатывает действия пользователя: просмотр вишлистов (<code>ShowFriendList_handler.py</code> для просмотра вишлиста друзей и <code>ShowMyList_handler.py</code> для просмотра своего вишлиста), создание подарков (<code>CreateNewGift_handler.py</code>), закрытие вишлистов кодовым словом (<code>CloseMyList_handler.py</code>) и удаление подарков (<code>DeleteMyGift_handler.py</code>).</p>
 
-<p>Так же стоит уделить внимаение файлам <code>db.py</code> и <code>wishlist_view.py</code></p>
+<p>Так же стоит уделить внимание файлам <code>db.py</code> и <code>wishlist_view.py</code></p>
 
 <p><code>wishlist_view.py</code> - содержит инструкцию для вызова самого вишлиста и сборки его в сообщения. Применяеется в <code>ShowFriendList_handler.py</code>, <code>ShowMyList_handler.py</code> а так же в <code>DeleteMyGift_handler.py</code></p>
 
@@ -87,7 +87,7 @@ CREATE INDEX idx_gifts_user_id ON gifts(user_id);
   </li>
   <li>Установите Python 3.13.</li>
   <li>Установите зависимости:
-    <pre><code>pip install python-telegram-bot psycopg2-binary python-dotenv </code></pre>
+    <pre><code>pip install python-telegram-bot psycopg2-binary python-dotenv</code></pre>
   </li>
   <li>Разверните PostgreSQL и создайте базу данных для бота.</li>
   <li>Настройте переменные окружения в .env файле: токен бота (<code>BOT_TOKEN</code>) и параметры подключения к БД.</li>
@@ -100,6 +100,6 @@ CREATE INDEX idx_gifts_user_id ON gifts(user_id);
 <ul>
   <li>python v3.13</li>
   <li>python telegram bot v22.5</li>
-  <li>postgresSQL v18.6</li>
+  <li>PostgreSQL v18.6</li>
   <li>psycopg2</li>
 </ul>
