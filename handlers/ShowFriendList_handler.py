@@ -15,6 +15,7 @@ from db import get_connection
 #import show list function
 from wishlist_view import send_wishlist
 from handlers.ShowMyList_handler import fetch_gifts
+from handlers.CloseMyList_handler import hash_data
 
 #define the stages of the conversation
 USERNAME, CODE = range(2)
@@ -107,7 +108,7 @@ async def check_code(update: Update, context: ContextTypes.DEFAULT_TYPE) -> int:
             )
             row = cur.fetchone()
 
-    if not row or row[0] != code:
+    if not row or row[0] != hash_data(code):
         await update.message.reply_text("Неверное кодовое слово. Попробуйте снова:")
         return CODE
 
