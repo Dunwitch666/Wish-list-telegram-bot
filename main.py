@@ -10,7 +10,7 @@ from contextlib import closing
 import logging
 
 #db import
-from db import get_connection, register_user
+from db import register_user
 
 #handlers import
 from handlers.ShowMyList_handler import show_my_list
