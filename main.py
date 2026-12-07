@@ -48,6 +48,18 @@ async def handle_text(update: Update, context: ContextTypes.DEFAULT_TYPE) -> Non
     if text == "Мой вишлист":
         await show_my_list(update, context)
 
+#handle uncaught exceptions in handlers and notify the user
+async def error_handler(update: object, context: ContextTypes.DEFAULT_TYPE) -> None:
+    logging.exception("Exception while handling an update:", exc_info=context.error)
+
+    if isinstance(update, Update) and update.effective_message:
+        try:
+            await update.effective_message.reply_text(
+                "Что-то пошло не так. Попробуйте позже."
+            )
+        except Exception:
+            logging.exception("Failed to send error message to the user.")
+
 #main function to run the bot
 def main():
     app = Application.builder().token(TOKEN).build()
@@ -60,6 +72,7 @@ def main():
     app.add_handler(show_friend_list_conv)
 
     app.add_handler(MessageHandler(filters.TEXT & ~filters.COMMAND, handle_text))
+    app.add_error_handler(error_handler)
 
     app.run_polling()
 
