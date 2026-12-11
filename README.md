@@ -16,13 +16,13 @@
 
 <h3>Video Demo</h3>
 <p>Watch the bot interface and in action:</p>
-<img src="for_readme/video1.gif" width="600">
-<img src="for_readme/video2.gif" width="600">
+<img src="assets/video1.gif" width="600">
+<img src="assets/video2.gif" width="600">
 
 <h3>How it works</h3>
 <p>To understand how the bot works, I created something like an activity diagram.</p>
 
-<img src="for_readme/diagram.png" width="800">
+<img src="assets/diagram.png" width="800">
 
 <p>The diagram above illustrates the bot's primary operational scenarios. It shows how the bot handles user actions, such as viewing wishlists (using <code>ShowFriendList_handler.py</code> for friends' wishlists and <code>ShowMyList_handler.py</code> for one's own), creating gifts (<code>CreateNewGift_handler.py</code>), securing wishlists with a code word (<code>CloseMyList_handler.py</code>), and deleting gifts (<code>DeleteMyGift_handler.py</code>).</p>
 

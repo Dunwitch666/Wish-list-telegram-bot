@@ -16,13 +16,13 @@
 
 <h3>Видеодемонстрация</h3>
 <p>Посмотрите работу бота и интерфейс в действии:</p>
-<img src="for_readme/video1.gif" width="600">
-<img src="for_readme/video2.gif" width="600">
+<img src="assets/video1.gif" width="600">
+<img src="assets/video2.gif" width="600">
 
 <h3>Принцип работы</h3>
 <p>Для понимания работы бота я составил подобие диаграммы деятельности.</p>
 
-<img src="for_readme/diagram_ru.png" width="800">
+<img src="asssets/diagram_ru.png" width="800">
 
 <p>Диаграмма выше показывает основные сценарии работы бота. Она создана для иллюстрации того, как бот обрабатывает действия пользователя: просмотр вишлистов (<code>ShowFriendList_handler.py</code> для просмотра вишлиста друзей и <code>ShowMyList_handler.py</code> для просмотра своего вишлиста), создание подарков (<code>CreateNewGift_handler.py</code>), закрытие вишлистов кодовым словом (<code>CloseMyList_handler.py</code>) и удаление подарков (<code>DeleteMyGift_handler.py</code>).</p>
 
