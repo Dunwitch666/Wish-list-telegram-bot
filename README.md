@@ -1,3 +1,5 @@
+[![English](https://img.shields.io/badge/lang-English-brightgreen)](README.md) [![Русский](https://img.shields.io/badge/lang-Русский-lightgrey)](README_RU.md)
+
 <h1>Wishlist Bot✨</h1>
 
 <h3>Description</h3>

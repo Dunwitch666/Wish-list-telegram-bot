@@ -1,3 +1,5 @@
+[![English](https://img.shields.io/badge/lang-English-lightgrey)](README.md) [![Русский](https://img.shields.io/badge/lang-Русский-brightgreen)](README_RU.md)
+
 <h1>Бот желаний✨</h1>
 
 <h3>Описание</h3>
